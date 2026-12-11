@@ -1,0 +1,20 @@
+# Estructura
+
+cross-channel-marketing-analytics/
+├── data/
+│   ├── raw/                  # Datos crudos inmutables (NUNCA se sobreescriben)
+│   ├── interim/              # Copias de respaldo fechadas con hash SHA-256
+│   └── processed/            # Tablas limpias y dimensión calendario listas para Power BI
+├── notebooks/
+│   ├── 00_generacion_datos_y_respaldo.ipynb
+│   ├── 01_auditoria_y_limpieza.ipynb
+│   └── 02_eda_estadistica_negocio.ipynb
+├── powerbi/
+│   └── Cross_Channel_Marketing_Portfolio.pbix
+├── docs/
+│   ├── registro_procesos.md  # Bitácora técnica y decisiones de negocio
+│   ├── diccionario_datos.md  # Definición de columnas, tipos y reglas de negocio
+│   └── guia_auditoria.md     # Checklist de diagnóstico y glosario
+├── assets/                   # Capturas del dashboard y gráficas estadísticas para el README
+├── .gitignore
+└── README.md 
